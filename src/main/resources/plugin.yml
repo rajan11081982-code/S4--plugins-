@@ -1,5 +1,5 @@
 
-name: S4Homes
+name: MHomes
 version: '1.0'
 main: com.s4.homes.Main
 api-version: '26.1'
