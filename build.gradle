@@ -18,7 +18,7 @@ repositories {
 
 dependencies {
     compileOnly 'io.papermc.paper:paper-api:26.3.build.+'
-    compileOnly 'com.github.booksaw:BetterTeams:5.1.7'
+    compileOnly 'com.github.booksaw:BetterTeams:5.1.8'
 }
 
 tasks.withType(JavaCompile).configureEach {
