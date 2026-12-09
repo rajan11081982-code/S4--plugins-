@@ -1,0 +1,16 @@
+
+name: S4Homes
+version: '1.0'
+main: com.s4.homes.Main
+api-version: '26.1'
+description: Homes menu for S4 SMP
+
+commands:
+  home:
+    description: Open the homes menu
+    aliases: [homes]
+
+permissions:
+  home.vip:
+    description: Allows using the VIP+ home slot
+    default: op
